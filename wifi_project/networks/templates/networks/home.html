@@ -1,0 +1,163 @@
+{% extends 'networks/base.html' %}
+
+{% block content %}
+
+<div class="hero-section position-relative d-flex align-items-center justify-content-center mb-5 mx-3 mx-md-4 mt-3 rounded-5 shadow-lg overflow-hidden" style="min-height: 750px;">
+    
+    <div class="position-absolute top-0 start-0 w-100 h-100" 
+         style="background-image: url('/static/images/home.png'); background-size: cover; background-position: center; z-index: -1;">
+    </div>
+    <div class="position-absolute top-0 start-0 w-100 h-100" 
+         style="background: radial-gradient(circle at center, rgba(15, 23, 42, 0.45) 0%, rgba(10, 14, 28, 0.95) 100%); z-index: -1;">
+    </div>
+
+    <div class="text-center position-relative px-3 d-flex flex-column align-items-center justify-content-center h-100 pt-5" style="z-index: 1; max-width: 950px;">
+
+        <h1 class="text-uppercase text-white mb-3 display-3 fw-bold" style="font-family: 'Rajdhani', sans-serif; letter-spacing: 3px; line-height: 1.1; text-shadow: 0 5px 15px rgba(0,0,0,0.5);">
+            Mobilné a bezdrôtové<br>
+            <span style="background: linear-gradient(to right, #4facfe 0%, #00f2fe 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">dátové siete</span>
+        </h1>
+
+        <div class="my-4 rounded-pill" style="width: 100px; height: 4px; background: #0ea5e9; box-shadow: 0 0 10px #0ea5e9;"></div>
+
+        <p class="lead text-light opacity-90 mx-auto" style="max-width: 750px; font-size: 1.2rem; line-height: 1.6;">
+            Riadenie frekvenčného spektra, regulácia a technologický vývoj mobilných a bezdrôtových sietí v kontexte Českej republiky.
+        </p>
+        
+        <a href="#uvod" class="btn px-5 py-3 fw-bold rounded-pill text-white text-uppercase shadow-lg transition-hover" 
+           style="position: absolute; bottom: -130px; left: 50%; transform: translateX(-50%); background: linear-gradient(90deg, #20165bbb 0%, #27b8e8c4 100%); letter-spacing: 2px; border: none; min-width: 250px; z-index: 10;">
+            Začať prehliadku
+        </a>
+        
+        <div class="animate-bounce" style="position: absolute; bottom: -200px; left: 48%; transform: translateX(-50%); z-index: 10;">
+            <a href="#uvod" class="text-white opacity-50 fs-3">
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
+        </div>
+    </div>
+</div>
+
+<style>
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+  40% {transform: translateY(-10px);}
+  60% {transform: translateY(-5px);}
+}
+.animate-bounce {
+  animation: bounce 2s infinite;
+}
+.wave-divider {
+    width: 100%;
+    height: auto;
+    max-height: 80px;
+    object-fit: cover;
+    opacity: 1.8; 
+    margin: 3rem 0;
+    display: block;
+}
+</style>
+
+<div id="uvod" class="row justify-content-center mb-5 pt-4" style="scroll-margin-top: 120px;">
+    <div class="col-lg-10">
+        <div class="p-4 p-md-5 rounded-4" style="background: rgba(15, 23, 42, 0.6); border-left: 4px solid var(--neon-blue); box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1); backdrop-filter: blur(5px);">
+            <h3 class="text-white mb-4 text-uppercase" style="font-family: 'Rajdhani', sans-serif;">Úvod do problematiky</h3>
+            <p class="text-white-50 fs-5" style="text-align: justify;">
+                Mobilné a bezdrôtové dátové siete predstavujú základ modernej digitálnej spoločnosti. Ich fungovanie je úzko späté s využívaním frekvenčného spektra, ktoré je obmedzeným a regulovaným zdrojom. Efektívne rozdelenie frekvenčných pásiem, výber vhodných technológií a nastavenie regulačných pravidiel zohrávajú kľúčovú úlohu pri zabezpečení spoľahlivej a stabilnej komunikácie.
+            </p>
+            <p class="text-white-50 fs-5" style="text-align: justify;">
+                Táto práca sa zameriava na rozdelenie frekvenčných pásiem a jednotlivé bezdrôtové technológie, ktoré tieto pásma využívajú. Osobitná pozornosť je venovaná rozdielom medzi licencovanými a nelicencovanými pásmami, ich výhodám a obmedzeniam, ako aj praktickým príkladom regulácie zo strany príslušných orgánov.
+            </p>
+            <p class="text-white-50 fs-5 mb-0" style="text-align: justify;">
+                Súčasťou práce sú aj konkrétne príklady správy bezdrôtového frekvenčného spektra v Českej republike, vrátane regulačných mechanizmov a aktuálnych výziev.
+            </p>
+        </div>
+    </div>
+</div>
+
+<img src="/static/images/border.png" alt="divider" class="wave-divider">
+
+<div class="row g-5 mb-5">
+    <div class="col-md-4">
+        <div class="custom-card h-100">
+            <div class="icon-box"><i class="fa-solid fa-wave-square"></i></div>
+            <h3 class="text-uppercase h5">Frekvenčné pásma</h3>
+            <p class="text-white-50 small">Ako je rádiové spektrum rozdelené, prečo je obmedzené a ako ovplyvňuje kvalitu bezdrôtovej komunikácie.</p>
+            <a href="{% url 'bands' %}" class="text-decoration-none text-info fw-bold stretched-link">Otvoriť sekciu &rarr;</a>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="custom-card h-100">
+            <div class="icon-box"><i class="fa-solid fa-microchip"></i></div>
+            <h3 class="text-uppercase h5">State of the Art</h3>
+            <p class="text-white-50 small">Najnovšie trendy: 5G, Wi-Fi 6E, mmWave pásma a rast IoT ekosystémov.</p>
+            <a href="{% url 'technologies' %}" class="text-decoration-none text-info fw-bold stretched-link">Otvoriť sekciu &rarr;</a>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="custom-card h-100">
+            <div class="icon-box"><i class="fa-solid fa-scale-balanced"></i></div>
+            <h3 class="text-uppercase h5">Regulácia (ČTÚ)</h3>
+            <p class="text-white-50 small">Aukcie frekvencií, legislatívny rámec a praktické príklady správy spektra v ČR.</p>
+            <a href="{% url 'legislativa' %}" class="text-decoration-none text-info fw-bold stretched-link">Otvoriť sekciu &rarr;</a>
+        </div>
+    </div>
+</div>
+
+<img src="/static/images/border.png" alt="divider" class="wave-divider">
+
+<div class="row justify-content-center py-4">
+    <div class="col-lg-10 text-center">
+        <h2 class="fw-bold mb-5 text-white text-uppercase" style="font-family: 'Rajdhani', sans-serif;">Prečo je táto téma kľúčová?</h2>
+    </div>
+    
+    <div class="col-md-4 mb-4">
+        <div class="d-flex flex-column align-items-center text-center px-3">
+            <div class="mb-3 p-3 rounded-circle bg-dark border border-info border-opacity-25">
+                <i class="fa-solid fa-circle-check text-info fs-3"></i>
+            </div>
+            <h5 class="fw-bold text-white">Limitované zdroje</h5>
+            <p class="text-white-50 small">Rádiové spektrum je vyčerpateľný prírodný zdroj, ktorý si vyžaduje precízne riadenie a plánovanie.</p>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="d-flex flex-column align-items-center text-center px-3">
+            <div class="mb-3 p-3 rounded-circle bg-dark border border-info border-opacity-25">
+                <i class="fa-solid fa-shield-halved text-info fs-3"></i>
+            </div>
+            <h5 class="fw-bold text-white">Bezpečnosť a rušenie</h5>
+            <p class="text-white-50 small">Ochrana kritickej infraštruktúry a prevencia pred vzájomným rušením signálov v preplnenom éteri.</p>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="d-flex flex-column align-items-center text-center px-3">
+            <div class="mb-3 p-3 rounded-circle bg-dark border border-info border-opacity-25">
+                <i class="fa-solid fa-rocket text-info fs-3"></i>
+            </div>
+            <h5 class="fw-bold text-white">Technologický rozvoj</h5>
+            <p class="text-white-50 small">Bez efektívnej regulácie by nebolo možné zavádzať nové generácie mobilných sietí a inovácií.</p>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-5 pb-5">
+    <div class="col-12">
+        <div class="fact-banner p-4 p-md-5 d-flex align-items-center justify-content-between flex-wrap gap-4 position-relative overflow-hidden">
+            <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0,0,0,0.2);"></div>
+            
+            <div style="flex: 1; min-width: 300px; position: relative; z-index: 1;">
+                <h4 class="text-info mb-3"><i class="fa-regular fa-lightbulb me-2"></i> Vedeli ste?</h4>
+                <p class="mb-0 text-white opacity-90 fs-5">
+                    Pásmo <strong class="text-white">60 GHz</strong> (WiGig) umožňuje prenos rýchlosťou až 7 Gbps. Signál je však taký krehký, že ho dokáže zablokovať aj ľudská ruka, preto sa používa len na krátke vzdialenosti (napr. VR okuliare).
+                </p>
+            </div>
+
+            <div class="d-none d-md-block" style="position: relative; z-index: 1;">
+                <i class="fa-solid fa-wifi fact-icon-large text-info opacity-25"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

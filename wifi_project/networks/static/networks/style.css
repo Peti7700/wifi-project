@@ -1,0 +1,234 @@
+/* Import moderného písma */
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Outfit:wght@300;400;600&display=swap');
+
+:root {
+    --neon-blue: #0ea5e9;       /* Svietivá modrá */
+    --neon-purple: #8b5cf6;     /* Fialová */
+    --dark-bg: #0f172a;         /* Tmavé pozadie */
+    --card-bg: rgba(30, 41, 59, 0.6); /* Priehľadná karta */
+    --text-main: #f8fafc;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    /* Tmavé pozadie s jemným gradientom */
+    background: radial-gradient(circle at top right, #1e1b4b, #0f172a);
+    color: var(--text-main);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Navigácia - priehľadná */
+.navbar {
+    background: rgba(15, 23, 42, 0.8) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar-brand {
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 1.8rem;
+    color: var(--text-main) !important;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    color: #94a3b8 !important;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--neon-blue) !important;
+    text-shadow: 0 0 10px rgba(14, 165, 233, 0.5);
+}
+
+/* HERO Sekcia */
+.hero-section {
+    padding: 6rem 0;
+    text-align: center;
+    position: relative;
+}
+
+.hero-section h1 {
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 4rem;
+    background: linear-gradient(to right, #fff, #94a3b8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1rem;
+}
+
+/* KARTY - Tu je nastavené oddelenie a dizajn */
+.custom-card {
+    background: var(--card-bg);
+    border: 1px solid rgba(255, 255, 255, 0.1); /* Jemný okraj */
+    border-radius: 16px;
+    padding: 2rem;
+    height: 100%;
+    backdrop-filter: blur(12px); /* Rozmazané pozadie za kartou */
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Efekt pri nabehnutí myšou - karta zasvieti */
+.custom-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--neon-blue);
+    box-shadow: 0 0 20px rgba(14, 165, 233, 0.2);
+}
+
+/* Nadpisy v kartách */
+.custom-card h3 {
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+    color: var(--neon-blue);
+    margin-top: 1rem;
+}
+
+/* Ikony */
+.icon-box {
+    font-size: 2.5rem;
+    color: white;
+    background: linear-gradient(135deg, var(--neon-blue), var(--neon-purple));
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+/* Pätička */
+footer {
+    background: rgba(2, 6, 23, 0.95) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    margin-top: 5rem;
+    padding: 2rem 0;
+    color: #64748b;
+}
+
+/* Tlačidlo */
+.btn-glow {
+    background: linear-gradient(90deg, var(--neon-blue), var(--neon-purple));
+    border: none;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    box-shadow: 0 0 15px rgba(139, 92, 246, 0.4);
+    transition: all 0.3s;
+}
+
+.btn-glow:hover {
+    box-shadow: 0 0 25px rgba(139, 92, 246, 0.7);
+    transform: scale(1.05);
+    color: white;
+}
+
+/* --- Pridaj toto na koniec style.css --- */
+
+/* Jemný oddeľovač sekcií */
+.section-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(14, 165, 233, 0.3), transparent);
+    margin: 4rem 0;
+    opacity: 0.6;
+}
+
+/* Úprava karty "Vedeli ste" - jemnejšia */
+.fact-card {
+    background: rgba(15, 23, 42, 0.3) !important; /* Priehľadnejšie pozadie */
+    border: 1px solid rgba(56, 189, 248, 0.15) !important; /* Jemnejší okraj */
+    backdrop-filter: blur(5px);
+}
+
+.fact-text {
+    font-size: 0.95rem; /* O trochu menšie písmo ako štandard */
+    line-height: 1.6;
+}
+
+/* Banner na spodku stránky - VYLEPŠENÝ */
+.fact-banner {
+    background: linear-gradient(90deg, rgba(15, 23, 42, 0.6) 0%, rgba(37, 99, 235, 0.2) 100%);
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    
+    /* 1. ZMENA: Viac miesta nad bannerom (+20px k tomu, čo tam už robí bootstrap) */
+    margin-top: 20px; 
+    
+    /* 3. ZMENA: Príprava na animáciu */
+    transition: all 0.4s ease;
+}
+
+/* Jemný efekt žiary na pozadí */
+.fact-banner::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(14, 165, 233, 0.1) 0%, transparent 70%);
+    z-index: 0;
+    transition: all 0.4s ease;
+}
+
+/* 3. ZMENA: Hover efekt pre celý banner (rozžiari sa okraj a pozadie) */
+.fact-banner:hover {
+    border-color: rgba(14, 165, 233, 0.6);
+    background: linear-gradient(90deg, rgba(15, 23, 42, 0.8) 0%, rgba(37, 99, 235, 0.3) 100%);
+    box-shadow: 0 10px 30px -10px rgba(14, 165, 233, 0.2);
+    transform: translateY(-2px); /* Jemne sa nadvihne */
+}
+
+/* 2. ZMENA: Úprava ikony (veľkosť a animácia) */
+.fact-icon-large {
+    font-size: 3rem; /* Menšia než predtým (bola cca 4rem) */
+    opacity: 0.15;   /* Menej výrazná */
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Pružná animácia */
+}
+
+/* --- Tech Table --- */
+.tech-table {
+    background: rgba(15, 23, 42, 0.6);
+    border-radius: 15px;
+    overflow: hidden; /* Aby rohy ostali guľaté */
+    border: 1px solid rgba(14, 165, 233, 0.2);
+    width: 100%;
+    color: #94a3b8;
+}
+
+.tech-table th {
+    background: rgba(30, 41, 59, 0.8);
+    color: var(--neon-blue);
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 1.5rem 1rem;
+    border-bottom: 2px solid rgba(14, 165, 233, 0.3);
+}
+
+.tech-table td {
+    padding: 1.2rem 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    vertical-align: middle;
+}
+
+.tech-table tr:last-child td {
+    border-bottom: none;
+}
+
+.tech-table tr:hover td {
+    background: rgba(14, 165, 233, 0.05);
+    color: white;
+}

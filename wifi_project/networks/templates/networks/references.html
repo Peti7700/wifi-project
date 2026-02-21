@@ -1,0 +1,133 @@
+{% extends 'networks/base.html' %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-9">
+            
+            <h2 class="text-uppercase mb-4 text-white font-tech text-glow" style="font-family: 'Rajdhani', sans-serif;">
+                Zoznam použitej literatúry a zdrojov
+            </h2>
+            
+            <div class="glass-panel p-4 p-md-5" style="background: rgba(30, 41, 59, 0.7); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 20px;">
+                
+                <h5 class="text-info mb-4 font-tech text-uppercase"><i class="fa-solid fa-gavel me-2"></i>Legislatíva a regulačné orgány</h5>
+                <ul class="list-unstyled text-white-50 mb-5">
+                    <li class="mb-4 ps-3 border-start border-info border-opacity-50">
+                        <strong class="d-block text-white">Český telekomunikační úřad (ČTÚ)</strong>
+                        <span class="d-block small">Plán využití rádiového spektra (PVRS), Aplikace Využití rádiového spektra a Národní kmitočtová tabulka. Vyhlášení výběrového řízení – aukce 700 MHz a 3,5 GHz (2020). Všeobecné oprávnění VO-R/12 (pásma 2,4–71 GHz).</span>
+                        <a href="https://spektrum.ctu.cz/" target="_blank" class="text-primary text-decoration-none small">
+                            <i class="fa-solid fa-link me-1"></i> spektrum.ctu.cz
+                        </a>
+                    </li>
+                    <li class="mb-4 ps-3 border-start border-info border-opacity-50">
+                        <strong class="d-block text-white">Zákon o elektronických komunikacích</strong>
+                        <span class="d-block small">Zákon č. 127/2005 Sb., o elektronických komunikacích a o změně některých souvisejících zákonů (Česká republika).</span>
+                        <a href="https://www.zakonyprolidi.cz/cs/2005-127" target="_blank" class="text-primary text-decoration-none small">
+                             <i class="fa-solid fa-link me-1"></i> zakonyprolidi.cz/cs/2005-127 </a>
+                    </li>
+                    <li class="mb-4 ps-3 border-start border-info border-opacity-50">
+                        <strong class="d-block text-white">Európska komisia (EC)</strong>
+                        <span class="d-block small">Radio Spectrum Policy Group (RSPG). Commission Implementing Decisions (EU) 2021/1067 a 2025/913 (pásmo 6 GHz pre WAS/RLAN – Wi-Fi 6E). 5G Action Plan and Spectrum Policy.</span>
+                        <a href="https://digital-strategy.ec.europa.eu" target="_blank" class="text-primary text-decoration-none small">
+                            <i class="fa-solid fa-link me-1"></i> digital-strategy.ec.europa.eu
+                        </a>
+                    </li>
+                    <li class="mb-4 ps-3 border-start border-info border-opacity-50">
+                        <strong class="d-block text-white">International Telecommunication Union (ITU)</strong>
+                        <span class="d-block small">Radio Regulations (ITU, Geneva). IMT-2020 (5G) Requirements. ITU-R M.2410.</span>
+                        <a href="https://www.itu.int" target="_blank" class="text-primary text-decoration-none small">
+                            <i class="fa-solid fa-link me-1"></i> itu.int
+                        </a>
+                    </li>
+                </ul>
+
+                <hr class="border-secondary my-5 opacity-25">
+
+                <h5 class="text-info mb-4 font-tech text-uppercase"><i class="fa-solid fa-microchip me-2"></i>Technické štandardy a asociácie</h5>
+                <ul class="list-unstyled text-white-50 mb-5">
+                    <li class="mb-4 ps-3 border-start border-primary border-opacity-50">
+                        <strong class="d-block text-white">IEEE (Institute of Electrical and Electronics Engineers)</strong>
+                        <span class="d-block small">IEEE 802.11ad/ay (WiGig 60 GHz), IEEE 802.11ax (Wi-Fi 6). MAC and Physical Layer (PHY) Specifications.</span>
+                        <a href="https://standards.ieee.org/" target="_blank" class="text-primary text-decoration-none small">
+                         <i class="fa-solid fa-link me-1"></i> standards.ieee.org
+                        </a>
+                    </li>
+                    <li class="mb-4 ps-3 border-start border-primary border-opacity-50">
+                        <strong class="d-block text-white">3GPP & GSMA</strong>
+                        <span class="d-block small">Release 15–17 Specifications (5G NR, NB-IoT). 5G Spectrum: Public Policy Position (2022).</span>
+                        <a href="https://www.3gpp.org" target="_blank" class="text-primary text-decoration-none small">
+                            <i class="fa-solid fa-link me-1"></i> 3gpp.org
+                        </a>
+                    </li>
+                    <li class="mb-4 ps-3 border-start border-primary border-opacity-50">
+                        <strong class="d-block text-white">LoRa Alliance & Wi-Fi Alliance</strong>
+                        <span class="d-block small">LoRaWAN® Specification & Regional Parameters (RP002) for EU863-870. Wi-Fi 6 & Wi-Fi 6E Overview.</span>
+                        <a href="https://lora-alliance.org/" target="_blank" class="text-primary text-decoration-none small">
+                            <i class="fa-solid fa-link me-1"></i> lora-alliance.org
+                        </a>
+                    </li>
+                    <li class="ps-3 border-start border-primary border-opacity-50">
+                        <strong class="d-block text-white">ETSI (European Telecommunications Standards Institute)</strong>
+                        <span class="d-block small">EN 300 220-2 (SRD zariadenia do 1 GHz). LPWAN and Radio Equipment Standards for Spectrum Management.</span>
+                        <a href="https://www.etsi.org/" target="_blank" class="text-primary text-decoration-none small">
+                         <i class="fa-solid fa-link me-1"></i> etsi.org
+                      </a>
+                    </li>
+                </ul>
+
+                <hr class="border-secondary my-5 opacity-25">
+
+<h5 class="text-info mb-4 font-tech text-uppercase"><i class="fa-solid fa-book me-2"></i>Odborné publikácie</h5>
+<ul class="list-unstyled text-white-50">
+    
+<li class="mb-3 ps-3 border-start border-secondary">
+    <span class="d-block">Slezak, C. et al. (2018). <i class="text-white">Empirical Effects of Dynamic Human-Body Blockage in 60 GHz Communications.</i> IEEE Communications Magazine, 56(12), 60-66.</span>
+    <span class="small fst-italic d-block mb-1">Štúdia zameraná na empirické merania a analýzu vplyvu dynamického blokovania signálu ľudským telom v 60 GHz pásmach (mmWave), čo má kľúčový dopad na stabilitu bezdrôtových sietí.</span>
+    <a href="https://ieeexplore.ieee.org/document/8570041" target="_blank" class="text-primary text-decoration-none small">
+        <i class="fa-solid fa-link me-1"></i> ieeexplore.ieee.org/document/8570041
+    </a>
+</li>
+    
+    <li class="ps-3 border-start border-secondary">
+        <span class="d-block">GSMA. (2022). <i class="text-white">5G Spectrum: Public Policy Position.</i></span>
+        <span class="small fst-italic d-block mb-1">Globálny pohľad na správu a prideľovanie spektra pre siete novej generácie.</span>
+        <a href="https://www.gsma.com/spectrum/" target="_blank" class="text-primary text-decoration-none small">
+            <i class="fa-solid fa-link me-1"></i> gsma.com/spectrum
+        </a>
+    </li>
+    
+</ul>
+
+<hr class="border-secondary my-5 opacity-25">
+
+                <h5 class="text-info mb-4 font-tech text-uppercase"><i class="fa-solid fa-robot me-2"></i>Nástroje umelej inteligencie</h5>
+                <ul class="list-unstyled text-white-50">
+                    <li class="ps-3 border-start border-secondary">
+                        <strong class="d-block text-white">OpenAI (2024). ChatGPT</strong>
+                        <span class="d-block small">Veľký jazykový model (LLM) a generatívna umelá inteligencia. Nástroj bol využitý predovšetkým na generovanie a úpravu ilustračných obrázkov 
+                            použitých v používateľskom rozhraní, ako aj na pomoc pri formátovaní textov.</span>
+                        <a href="https://chatgpt.com/" target="_blank" class="text-primary text-decoration-none small">
+                            <i class="fa-solid fa-link me-1"></i> chatgpt.com
+                        </a>
+                    </li>
+                </ul>
+
+            </div> <div class="text-center mt-5">
+                <a href="{% url 'home' %}" class="btn btn-outline-light rounded-pill px-4 py-2 opacity-75 hover-glow">
+                    <i class="fa-solid fa-arrow-left me-2"></i>Späť na úvod
+                </a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<style>
+    .font-tech { font-family: 'Rajdhani', sans-serif; font-weight: 600; }
+    .text-glow { text-shadow: 0 0 15px rgba(14, 165, 233, 0.4); }
+    .glass-panel { backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+    .hover-glow:hover { box-shadow: 0 0 15px rgba(255, 255, 255, 0.2); transition: 0.3s; }
+</style>
+
+{% endblock %}

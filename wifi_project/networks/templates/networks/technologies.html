@@ -1,0 +1,665 @@
+{% extends 'networks/base.html' %}
+
+{% block content %}
+
+<div class="hero-section text-center mb-5 pb-4 position-relative" style="margin-top: -2.5rem;">
+    
+    <div class="container position-relative" style="z-index: 2;"> 
+        
+        <h1 class="text-uppercase mb-3 display-4 fw-bold" style="font-family: 'Rajdhani', sans-serif; letter-spacing: 2px; text-shadow: 0 0 25px rgba(14, 165, 233, 0.5);">
+            Súčasné technológie
+        </h1>
+        
+        <div class="mx-auto mb-4" style="width: 80px; height: 3px; background: #0ea5e9; border-radius: 2px;"></div>
+
+        <p class="lead text-light opacity-75 mb-5 mx-auto" style="max-width: 900px;">
+            Prehľad dominantných mobilných a bezdrôtových technológií súčasnosti.
+        </p>
+
+        <div class="row g-4 justify-content-center mt-4">
+            
+            <div class="col-md-4 col-lg-3">
+                <div class="tech-card h-100 rounded-4 overflow-hidden position-relative" 
+                     style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.1); transition: all 0.3s ease;">
+                    <div class="img-container" style="height: 350px; overflow: hidden;">
+                        <img src="/static/images/wifi.png" alt="Wi-Fi" class="w-100 h-100" 
+                             style="object-fit: cover; filter: brightness(0.7); transition: filter 0.3s;">
+                    </div>
+                    <div class="p-3 text-center border-top border-white border-opacity-10">
+                        <h5 class="m-0 text-white text-uppercase fw-bold" style="font-family: 'Rajdhani', sans-serif; letter-spacing: 1px;">Wi-Fi 6 / 6E</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-lg-3">
+                <div class="tech-card h-100 rounded-4 overflow-hidden position-relative" 
+                     style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.1); transition: all 0.3s ease;">
+                    <div class="img-container" style="height: 350px; overflow: hidden;">
+                        <img src="/static/images/5g.png" alt="5G" class="w-100 h-100" 
+                             style="object-fit: cover; filter: brightness(0.7); transition: filter 0.3s;">
+                    </div>
+                    <div class="p-3 text-center border-top border-white border-opacity-10">
+                        <h5 class="m-0 text-white text-uppercase fw-bold" style="font-family: 'Rajdhani', sans-serif; letter-spacing: 1px;">5G Siete</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-lg-3">
+                <div class="tech-card h-100 rounded-4 overflow-hidden position-relative" 
+                     style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.1); transition: all 0.3s ease;">
+                    <div class="img-container" style="height: 350px; overflow: hidden;">
+                        <img src="/static/images/iot.png" alt="IoT" class="w-100 h-100" 
+                             style="object-fit: cover; filter: brightness(0.7); transition: filter 0.3s;">
+                    </div>
+                    <div class="p-3 text-center border-top border-white border-opacity-10">
+                        <h5 class="m-0 text-white text-uppercase fw-bold" style="font-family: 'Rajdhani', sans-serif; letter-spacing: 1px;">IoT Systémy</h5>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+<img src="/static/images/border.png" alt="divider" class="wave-divider" style="width: 100%; height: auto; display: block; margin: 0 auto;">
+
+
+<div class="row justify-content-center mt-5">
+    <div class="col-12">
+        <div class="p-4 p-md-5 rounded-4 position-relative" 
+             style="background: linear-gradient(180deg, rgba(15, 23, 42, 0.8) 0%, rgba(15, 23, 42, 0.4) 100%); 
+                    border-top: 3px solid #472eb1; 
+                    border-bottom: 1px solid rgba(255,255,255,0.05);
+                    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+                    backdrop-filter: blur(10px);">
+            
+            <div class="text-light opacity-90 fs-5 mb-5" style="text-align: justify; line-height: 1.8;">
+                <p class="mb-0">
+                    Súčasné mobilné a bezdrôtové siete tvoria rôznorodé prostredie, v ktorom spolu fungujú technológie s odlišným zameraním a vlastnosťami. Neexistuje jedno univerzálne riešenie, ktoré by bolo ideálne pre všetky situácie.
+                     Každá technológia je navrhnutá tak, aby uprednostňovala určitý parameter– napríklad <span class="text-info fw-bold" style="text-shadow: 0 0 10px rgba(14, 165, 233, 0.4);">vysokú prenosovú rýchlosť</span>, <span class="text-info fw-bold" style="text-shadow: 0 0 10px rgba(14, 165, 233, 0.4);">nízku latenciu</span> alebo <span class="text-info fw-bold" style="text-shadow: 0 0 10px rgba(14, 165, 233, 0.4);">úsporu energie</span>.
+                </p>
+            </div>
+
+            <div class="row g-5">
+                
+                <div class="col-md-4 text-center">
+                    <div class="mb-3 d-inline-flex align-items-center justify-content-center rounded-circle icon-glow-hover transition-all" 
+                         style="width: 80px; height: 80px; background: rgba(14, 165, 233, 0.1); border: 1px solid rgba(14, 165, 233, 0.2);">
+                        <i class="fa-solid fa-tower-cell text-info fs-2"></i>
+                    </div>
+                    <h5 class="text-white text-uppercase fw-bold mb-3" style="font-family: 'Rajdhani', sans-serif; letter-spacing: 1px;">5G Siete</h5>
+                    <p class="small text-white-50 px-2">
+                        Moderná širokopásmová infraštruktúra pre vysokorýchlostný prenos dát a kritickú komunikáciu.
+                    </p>
+                </div>
+
+                <div class="col-md-4 text-center position-relative">
+                    <div class="d-none d-md-block position-absolute start-0 top-0 h-100 border-start border-white border-opacity-10"></div>
+                    <div class="d-none d-md-block position-absolute end-0 top-0 h-100 border-end border-white border-opacity-10"></div>
+                    
+                    <div class="mb-3 d-inline-flex align-items-center justify-content-center rounded-circle icon-glow-hover transition-all" 
+                         style="width: 80px; height: 80px; background: rgba(14, 165, 233, 0.1); border: 1px solid rgba(14, 165, 233, 0.2);">
+                        <i class="fa-solid fa-wifi text-info fs-2"></i>
+                    </div>
+                    <h5 class="text-white text-uppercase fw-bold mb-3" style="font-family: 'Rajdhani', sans-serif; letter-spacing: 1px;">Wi-Fi 6 / 6E</h5>
+                    <p class="small text-white-50 px-2">
+                        Efektívne využitie spektra v husto osídlených oblastiach pre lokálne pripojenie.
+                    </p>
+                </div>
+
+                <div class="col-md-4 text-center">
+                    <div class="mb-3 d-inline-flex align-items-center justify-content-center rounded-circle icon-glow-hover transition-all" 
+                         style="width: 80px; height: 80px; background: rgba(14, 165, 233, 0.1); border: 1px solid rgba(14, 165, 233, 0.2);">
+                        <i class="fa-solid fa-circle-nodes text-info fs-2"></i>
+                    </div>
+                    <h5 class="text-white text-uppercase fw-bold mb-3" style="font-family: 'Rajdhani', sans-serif; letter-spacing: 1px;">IoT & LPWAN</h5>
+                    <p class="small text-white-50 px-2">
+                        Energeticky úsporné technológie pre senzory a zariadenia prenášajúce malé objemy dát.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="mt-5 pt-4 border-top border-white border-opacity-10 text-center">
+                <p class="mb-0 text-white opacity-75 fst-italic">
+                    "V praxi tieto technológie nefungujú oddelene, ale navzájom sa dopĺňajú a vytvárajú prepojený ekosystém."
+                </p>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<style>
+.transition-all {
+    transition: all 0.3s ease;
+}
+/* Efekt pre ikonky - po nabehnutí sa rozžiaria */
+.col-md-4:hover .icon-glow-hover {
+    background: rgba(14, 165, 233, 0.2) !important;
+    box-shadow: 0 0 25px rgba(14, 165, 233, 0.4);
+    transform: translateY(-5px);
+    border-color: rgba(14, 165, 233, 0.5) !important;
+}
+.col-md-4:hover h5 {
+    color: #0ea5e9 !important; /* Zmení farbu nadpisu na modrú */
+}
+</style>
+</div>
+
+<style>
+/* Efekt pri nabehnutí myšou: rozsvieti okraj a zosvetlí obrázok */
+.tech-card:hover {
+    border-color: rgba(14, 165, 233, 0.5) !important;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+.tech-card:hover img {
+    filter: brightness(0.9) !important;
+}
+</style>
+
+<img src="/static/images/border.png" alt="divider" class="wave-divider" style="width: 100%; height: auto; display: block; margin: 0 auto;">
+
+<div class="row mb-5 text-start">
+    <div class="col-12">
+        <div class="p-4 p-md-5 rounded-4 position-relative overflow-hidden" style="background: linear-gradient(135deg, rgba(15, 23, 42, 0.95) 0%, rgba(37, 99, 235, 0.15) 100%); border: 1px solid rgba(14, 165, 233, 0.3); box-shadow: 0 0 20px rgba(14, 165, 233, 0.1);">
+            
+            <div class="position-relative mb-4" style="z-index: 2;">
+                <div class="d-flex align-items-center mb-3 text-start">
+                    <div class="icon-box mb-0 me-3 d-flex align-items-center justify-content-center rounded-3" style="background: var(--neon-blue, #0ea5e9); width: 55px; height: 55px; flex-shrink: 0; box-shadow: 0 0 10px rgba(14, 165, 233, 0.5);">
+                        <i class="fa-solid fa-tower-cell text-white fs-4"></i>
+                    </div>
+                    <h2 class="text-white text-uppercase mb-0" style="font-family: 'Rajdhani', sans-serif; font-size: 1.75rem;">5G siete (IMT-2020)</h2>
+                </div>
+                
+                <p class="text-white-50 text-justify mb-2">
+                    Piatá generácia mobilných sietí (5G), štandardizovaná v rámci iniciatívy IMT-2020 Medzinárodnou telekomunikačnou úniou (ITU), predstavuje zásadný technologický posun oproti LTE (4G). 5G je navrhnutá tak, aby podporovala tri hlavné scenáre použitia využívajúc nízke, stredné aj vysoké (mmWave) pásma.
+                </p>
+                
+                <p class="text-info small fst-italic border-start border-info border-3 ps-3 mb-4" style="background: rgba(14, 165, 233, 0.1); padding: 8px;">
+                    <i class="fa-solid fa-circle-info me-2"></i>Uvedené rýchlosti predstavujú teoretické maximálne hodnoty definované v odporúčaniach ITU-R pre IMT-2020; reálne dosahované rýchlosti závisia od použitého pásma, šírky kanála a hustoty siete.
+                </p>
+
+                <div class="p-4 rounded-3 mb-2" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.05);">
+                    <h5 class="text-white text-uppercase mb-3 small fw-bold" style="font-family: 'Rajdhani', sans-serif; letter-spacing: 1px;">
+                        <i class="fa-solid fa-network-wired me-2 text-primary"></i>Architektúra a Inovácie
+                    </h5>
+                    
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                             <p class="text-white-50 small text-justify mb-0">
+                                5G využíva architektúru založenú na virtualizácii sieťových funkcií (<strong>NFV</strong>) a softvérovo definovaných sieťach (<strong>SDN</strong>). Kľúčovým prvkom je tzv. <strong class="text-white">network slicing</strong> , ktorý umožňuje vytvárať logicky oddelené siete s rôznymi parametrami kvality služby (QoS) nad jednou fyzickou infraštruktúrou.
+                            </p>
+                        </div>
+                        <div class="col-lg-6 border-start border-secondary border-opacity-25">
+                            <p class="text-white-50 small text-justify mb-0">
+                                Oproti LTE (4G) prináša 5G vyššiu spektrálnu efektivitu, <strong class="text-white">masívne MIMO</strong> anténne systémy a širšie kanály (až 100 MHz v sub-6 GHz a 400 MHz v mmWave pásmach).
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4 position-relative" style="z-index: 2;">
+                <div class="col-lg-4">
+                    <div class="p-4 rounded-3 h-100 transition-hover" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255,255,255,0.05);">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fa-solid fa-gauge-high text-success me-2 fs-4"></i>
+                            <h5 class="text-white mb-0" style="font-family: 'Rajdhani', sans-serif;">eMBB</h5>
+                        </div>
+                        <p class="text-white-50 small fst-italic mb-3">Enhanced Mobile Broadband</p>
+                        <hr class="border-secondary opacity-25 my-3">
+                        <p class="text-white small mb-0 text-justify">
+                            Zamerané na vysoké dátové rýchlosti a kapacitu siete. Teoretická maximálna rýchlosť downlinku môže dosahovať až 20 Gbps (pri ideálnych podmienkach a v mmWave pásmach). Tento režim je určený pre 4K/8K video, rozšírenú realitu (AR/VR) a vysokokapacitné dátové služby.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="p-4 rounded-3 h-100 transition-hover" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255,255,255,0.05);">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fa-solid fa-stopwatch text-warning me-2 fs-4"></i>
+                            <h5 class="text-white mb-0" style="font-family: 'Rajdhani', sans-serif;">URLLC</h5>
+                        </div>
+                        <p class="text-white-50 small fst-italic mb-3">Ultra-Reliable Low Latency Comm.</p>
+                        <hr class="border-secondary opacity-25 my-3">
+                        <p class="text-white small mb-0 text-justify">
+                            Hodnota <strong>1 ms</strong> predstavuje cieľovú latenciu na rádiovej vrstve - celková end-to-end latencia závisí od architektúry siete a spracovania dát. Využíva sa v kritických aplikáciách (priemysel 4.0, autonómne vozidlá).
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="p-4 rounded-3 h-100 transition-hover" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255,255,255,0.05);">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fa-solid fa-robot text-info me-2 fs-4"></i>
+                            <h5 class="text-white mb-0" style="font-family: 'Rajdhani', sans-serif;">mMTC</h5>
+                        </div>
+                        <p class="text-white-50 small fst-italic mb-3">Massive Machine-Type Comm.</p>
+                        <hr class="border-secondary opacity-25 my-3">
+                        <p class="text-white small mb-0 text-justify">
+                            Podpora masívneho počtu zariadení (až 1 milión zariadení na km²). Ide o základ pre Smart Cities, senzorové siete a rozsiahle IoT systémy.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="position-absolute pe-none" style="top: -10%; right: -5%; opacity: 0.03; transform: rotate(-15deg); z-index: 1;">
+                <i class="fa-solid fa-wifi text-white" style="font-size: 15rem;"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="section-divider"></div>
+
+<div class="row mb-5 text-start">
+    <div class="col-12">
+        <div class="p-4 p-md-5 rounded-4" style="background: linear-gradient(135deg, rgba(15, 23, 42, 0.9) 0%, rgba(59, 130, 246, 0.1) 100%); border: 1px solid rgba(59, 130, 246, 0.3);">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-7">
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="icon-box mb-0 me-3 d-flex align-items-center justify-content-center rounded-3" style="background: #3b82f6; width: 55px; height: 55px; flex-shrink: 0;">
+                            <i class="fa-solid fa-wifi text-white fs-4"></i>
+                        </div>
+            <h2 class="text-white text-uppercase mb-0" style="font-family: 'Rajdhani', sans-serif; font-size: 1.75rem;">Wi-Fi 6 a Wi-Fi 6E (IEEE 802.11ax)</h2>
+        </div>
+        <p class="text-white-50 text-justify mb-3">
+            Wi-Fi 6 (802.11ax) predstavuje evolúciu bezdrôtových lokálnych sietí. Oproti predchádzajúcim generáciám prináša:
+        </p>
+        
+        <ul class="list-unstyled mb-4 text-start">
+            <li class="d-flex mb-2 text-white-50 align-items-start">
+                <i class="fa-solid fa-check-circle text-primary me-3 mt-1 fs-6"></i>
+                <div><strong class="text-white">OFDMA</strong> – efektívnejšie rozdelenie kanála medzi viacerých používateľov</div>
+            </li>
+            <li class="d-flex mb-2 text-white-50 align-items-start">
+                <i class="fa-solid fa-check-circle text-primary me-3 mt-1 fs-6"></i>
+                <div><strong class="text-white">MU-MIMO</strong> – paralelný prenos k viacerým zariadeniam</div>
+            </li>
+            <li class="d-flex mb-2 text-white-50 align-items-start">
+                <i class="fa-solid fa-check-circle text-primary me-3 mt-1 fs-6"></i>
+                <div><strong class="text-white">TWT (Target Wake Time)</strong> – zníženie spotreby energie IoT zariadení</div>
+            </li>
+        </ul>
+
+        <div class="p-4 rounded-3" style="background: rgba(255,255,255,0.03); border-left: 4px solid var(--neon-blue, #0ea5e9);">
+            <p class="text-white small mb-2 text-justify">
+                <strong>Wi-Fi 6E</strong> rozširuje túto technológiu o pásmo 6 GHz, ktoré poskytuje výrazne väčšiu šírku pásma a znižuje rušenie.
+            </p>
+            <p class="text-white-50 extra-small fst-italic mb-0">
+                <i class="fa-solid fa-gavel me-1 text-info"></i>V Európskej únii je pásmo 6 GHz harmonizované pre bezlicenčné využitie podľa rozhodnutí Európskej komisie, pričom konkrétne technické podmienky stanovujú národné regulačné úrady.
+            </p>
+        </div>
+    </div>
+
+
+<div class="col-lg-5">
+    
+    <div class="h-100 d-flex flex-column gap-3">
+        
+        <div class="p-4 rounded-4" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05);">
+            
+            <div class="text-center mb-4">
+                 <i class="fa-solid fa-microchip text-primary mb-2" style="font-size: 2rem;"></i>
+                 <h5 class="text-white text-uppercase" style="font-family: 'Rajdhani', sans-serif; letter-spacing: 1px;">Výkon a Parametre</h5>
+            </div>
+            
+            <div class="row g-2 mb-4 text-center">
+                <div class="col-6">
+                    <div class="p-2 rounded-3 border border-secondary border-opacity-25" style="background: rgba(14, 165, 233, 0.1);">
+                        <span class="d-block text-white-50 extra-small text-uppercase" style="font-size: 0.7rem;">Rýchlosť</span>
+                        <span class="d-block text-info fw-bold">9,6 Gbps</span>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="p-2 rounded-3 border border-secondary border-opacity-25" style="background: rgba(255, 255, 255, 0.05);">
+                        <span class="d-block text-white-50 extra-small text-uppercase" style="font-size: 0.7rem;">Modulácia</span>
+                        <span class="d-block text-white fw-bold">1024-QAM</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-sm table-borderless mb-0 align-middle">
+                    <thead class="border-bottom border-secondary border-opacity-25">
+                        <tr>
+                            <th class="bg-transparent text-start small text-uppercase text-white-50 py-2">Pásmo</th>
+                            <th class="bg-transparent text-center small text-uppercase text-white-50 py-2">Dosah</th>
+                            <th class="bg-transparent text-end small text-uppercase text-white-50 py-2">Rušenie</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-white">
+                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.03);">
+                            <td class="bg-transparent text-start fw-bold text-white py-2">2.4 GHz</td>
+                            <td class="bg-transparent text-center text-success small py-2">Vysoký</td>
+                            <td class="bg-transparent text-end text-danger small py-2">Vysoké</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.03);">
+                            <td class="bg-transparent text-start fw-bold text-white py-2">5 GHz</td>
+                            <td class="bg-transparent text-center text-warning small py-2">Stredný</td>
+                            <td class="bg-transparent text-end text-warning small py-2">Stredné</td>
+                        </tr>
+                        <tr>
+                            <td class="bg-transparent text-start fw-bold text-info py-2">6 GHz</td>
+                            <td class="bg-transparent text-center text-danger small py-2">Nízky</td>
+                            <td class="bg-transparent text-end text-success small py-2">Žiadne</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="p-4 rounded-4" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(245, 158, 11, 0.2);">
+            <div class="d-flex align-items-center mb-3">
+                <i class="fa-solid fa-triangle-exclamation text-warning me-2"></i>
+                <h6 class="text-warning mb-0 text-uppercase" style="font-family: 'Rajdhani', sans-serif;">Obmedzenia 6/6E</h6>
+            </div>
+            
+            <ul class="list-unstyled mb-0 text-white-50 small">
+                <li class="mb-2 d-flex align-items-start">
+                    <i class="fa-solid fa-xmark text-danger me-2 mt-1 opacity-75"></i>
+                    <span class="text-justify"><strong>Fyzika vĺn:</strong> Vyššia frekvencia (6 GHz) má výrazne slabšiu schopnosť prenikať cez steny a prekážky.</span>
+                </li>
+                <li class="mb-2 d-flex align-items-start">
+                    <i class="fa-solid fa-xmark text-danger me-2 mt-1 opacity-75"></i>
+                    <span class="text-justify"><strong>Kompatibilita:</strong> Staršie zariadenia túto sieť vôbec nevidia, je nutný nový hardvér.</span>
+                </li>
+                <li class="d-flex align-items-start">
+                    <i class="fa-solid fa-xmark text-danger me-2 mt-1 opacity-75"></i>
+                    <span class="text-justify">Vyššia citlivosť na útlm signálu so vzdialenosťou.</span>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="section-divider"></div>
+
+
+<div class="row mb-5 text-start">
+    <div class="col-12">
+        <div class="p-4 p-md-5 rounded-4" style="background: linear-gradient(135deg, rgba(15, 23, 42, 0.9) 0%, rgba(59, 130, 246, 0.1) 100%); border: 1px solid rgba(59, 130, 246, 0.3);">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-7">
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="icon-box mb-0 me-3 d-flex align-items-center justify-content-center rounded-3" style="background: #3b82f6; width: 55px; height: 55px; flex-shrink: 0;">
+                            <i class="fa-solid fa-circle-nodes text-white fs-4"></i>
+                        </div>
+        <h2 class="text-white text-uppercase mb-0" style="font-family: 'Rajdhani', sans-serif; font-size: 1.75rem;">IoT a LPWAN Technológie</h2>
+    </div>
+</div>
+
+<div class="row g-4 mb-5">
+    <div class="col-md-6">
+        <div class="p-4 rounded-4 h-100 position-relative" style="background: rgba(30, 41, 59, 0.4); border-left: 5px solid #f59e0b;">
+            <div class="d-flex justify-content-between align-items-center mb-4 text-start">
+                <h3 class="text-white h4 mb-0" style="font-family: 'Rajdhani', sans-serif;">LoRaWAN</h3>
+                <span class="badge bg-dark border border-warning text-warning px-3 py-2">LPWAN</span>
+            </div>
+            <p class="text-white-50 text-justify small mb-4">
+                LoRaWAN je nízkoenergetická sieťová technológia určená pre veľký dosah. V Európe využíva najmä nelicencované pásmo 868 MHz.
+            </p>
+            <div class="mt-3 text-start">
+                <strong class="text-white small d-block mb-2">Charakteristika:</strong>
+                <ul class="text-white-50 small ps-3 mb-4">
+                    <li class="mb-1">nízka dátová rýchlosť, dlhý dosah (km)</li>
+                    <li class="mb-1">extrémne nízka spotreba energie</li>
+                    <li class="mb-1">využíva moduláciu LoRa (Chirp Spread Spectrum)</li>
+                    <li class="mb-1">typická prenosová rýchlosť: približne 0,3 – 50 kbps.</li>
+                </ul>
+                <p class="text-warning small fst-italic mb-3 border-top border-secondary border-opacity-25 pt-3 text-justify">
+                    <i class="fa-solid fa-scale-balanced me-1"></i>V pásme 868 MHz podlieha LoRaWAN viacerým regulačným obmedzeniam podľa <strong>ETSI</strong>, najmä limitu vysielacieho výkonu (typicky <strong>14 dBm EIRP</strong>) a obmedzeniu času vysielania (<strong>duty cycle</strong>, napr. 1 %). Cieľom je zabrániť nadmernému zahlteniu nelicencovaného spektra.
+                </p>
+                <p class="text-white-50 small fst-italic mb-3 border-top border-secondary border-opacity-25 pt-3 text-justify">
+                    <i class="fa-solid fa-circle-exclamation me-1 text-danger"></i><strong>Obmedzenia:</strong> Žiadna garantovaná QoS, možná kolízia paketov v hustej sieti a limitované payload veľkosti.
+                </p>
+                <strong class="text-white small d-block mb-1">Použitie:</strong>
+                <p class="text-white-50 small mb-0">Environmentálne senzory, poľnohospodárstvo.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="p-4 rounded-4 h-100 position-relative" style="background: rgba(30, 41, 59, 0.4); border-left: 5px solid #ef4444;">
+            <div class="d-flex justify-content-between align-items-center mb-4 text-start">
+                <h3 class="text-white h4 mb-0" style="font-family: 'Rajdhani', sans-serif;">NB-IoT</h3>
+                <span class="badge bg-dark border border-danger text-danger px-3 py-2">3GPP / LTE</span>
+            </div>
+            <p class="text-white-50 text-justify small mb-4">
+                NB-IoT (Narrowband IoT) funguje v licencovaných pásmach mobilných operátorov a poskytuje garantovanú kvalitu služby (QoS).
+            </p>
+            <div class="mt-3 text-start">
+                <strong class="text-white small d-block mb-2">Charakteristika:</strong>
+                <ul class="text-white-50 small ps-3 mb-4">
+                    <li class="mb-1">vysoká spoľahlivosť a bezpečnosť</li>
+                    <li class="mb-1">dobrá schopnosť prenikania cez prekážky</li>
+                    <li class="mb-1">štandardizované v rámci 3GPP (Release 13+)</li>
+                </ul>
+                <p class="text-danger small fst-italic mb-3 border-top border-secondary border-opacity-25 pt-3">
+                    <i class="fa-solid fa-microchip me-1"></i>NB-IoT využíva veľmi úzke pásmo (180 kHz) a je optimalizovaný pre nízke dátové prenosy s vysokou energetickou efektivitou.
+                </p>
+                <p class="text-white-50 small fst-italic mb-3 border-top border-secondary border-opacity-25 pt-3 text-justify">
+                    <i class="fa-solid fa-circle-exclamation me-1 text-danger"></i><strong>Obmedzenia:</strong> Na rozdiel od LoRaWAN existuje úplná závislosť od pokrytia mobilného operátora, využívanie licenčných pásiem a s tým spojené <strong>vyššie prevádzkové náklady</strong>.
+                </p>
+                <strong class="text-white small d-block mb-1">Použitie:</strong>
+                <p class="text-white-50 small mb-0">Smart metering, monitorovanie infraštruktúry.</p>
+            </div>
+        </div>
+  </div></div>  </div>
+</div>
+</div>
+
+<div class="section-divider"></div>
+
+<div class="row mb-5 justify-content-center">
+    <div class="col-lg-10">
+        <h4 class="text-white text-center mb-4 text-uppercase" style="font-family: 'Rajdhani', sans-serif;">Súhrnné porovnanie technológií</h4>
+        <div class="table-responsive rounded-3 border border-secondary border-opacity-25">
+            <table class="table table-dark table-hover mb-0 text-center align-middle" style="background-color: rgba(15, 23, 42, 0.8);">
+                <thead class="bg-dark text-uppercase small text-secondary">
+                    <tr>
+                        <th class="py-3">Technológia</th>
+                        <th class="py-3">Pásmo</th>
+                        <th class="py-3">Typ siete</th>
+                        <th class="py-3">Latencia</th>
+                        <th class="py-3">Primárne použitie</th>
+                    </tr>
+                </thead>
+                <tbody class="border-top border-secondary border-opacity-25">
+                    <tr>
+                        <td class="fw-bold text-info">5G (IMT-2020)</td>
+                        <td class="small">Nízke, Stredné, mmWave</td>
+                        <td class="small">WWAN (Mobilná)</td>
+                        <td class="small text-success fw-bold">&lt; 1 ms (URLLC)</td>
+                        <td class="small text-start ps-4">Kritické aplikácie, eMBB, mMTC</td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold text-primary">Wi-Fi 6E</td>
+                        <td class="small">2.4 / 5 / 6 GHz</td>
+                        <td class="small">WLAN (Lokálna)</td>
+                        <td class="small text-info">Nízka (cca 2-10 ms)</td>
+                        <td class="small text-start ps-4">Vysokorýchlostný internet v interiéri</td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold text-warning">LoRaWAN</td>
+                        <td class="small">868 MHz (Nelicencované)</td>
+                        <td class="small">LPWAN</td>
+                        <td class="small text-danger">Vysoká (sekundy)</td>
+                        <td class="small text-start ps-4">Senzory, batériové zariadenia, dlhý dosah</td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold text-danger">NB-IoT</td>
+                        <td class="small">Licencované LTE</td>
+                        <td class="small">LPWAN</td>
+                        <td class="small text-warning">Stredná / Vysoká</td>
+                        <td class="small text-start ps-4">Merače, infraštruktúra (vyžaduje QoS)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<img src="/static/images/border.png" alt="divider" class="wave-divider" style="width: 120%; height: auto; display: block; margin: 0 auto;">
+
+<div class="row mb-5 g-3">
+    <div class="col-12">
+        <h4 class="text-white text-center mb-2 text-uppercase" style="font-family: 'Rajdhani', sans-serif;">Limitácie súčasných technológií</h4>
+        <p class="text-white-50 text-center small mx-auto mb-4" style="max-width: 700px;">
+            Každá technológia prináša výhody, ale zároveň aj technické a prevádzkové obmedzenia, ktoré ovplyvňujú jej praktické nasadenie v reálnom prostredí.
+        </p>
+    </div>
+    
+    <div class="col-md-3 col-6">
+        <div class="p-3 text-center rounded-3 border border-danger border-opacity-50 h-100" style="background: rgba(239, 68, 68, 0.1);">
+            <i class="fa-solid fa-tower-broadcast text-danger mb-2 fs-4"></i>
+            <h6 class="text-white small">5G mmWave</h6>
+            <span class="text-white-50 extra-small">Vysoká citlivosť na útlm (prekážky, dážď, lístie)</span>
+        </div>
+    </div>
+    <div class="col-md-3 col-6">
+        <div class="p-3 text-center rounded-3 border border-warning border-opacity-50 h-100" style="background: rgba(245, 158, 11, 0.1);">
+            <i class="fa-solid fa-house-signal text-warning mb-2 fs-4"></i>
+            <h6 class="text-white small">Wi-Fi (2.4 GHz)</h6>
+            <span class="text-white-50 extra-small">Výrazné rušenie v hustej zástavbe a obmedzený počet kanálov</span>
+        </div>
+    </div>
+    <div class="col-md-3 col-6">
+        <div class="p-3 text-center rounded-3 border border-warning border-opacity-50 h-100" style="background: rgba(245, 158, 11, 0.1);">
+            <i class="fa-solid fa-satellite-dish text-warning mb-2 fs-4"></i>
+            <h6 class="text-white small">LPWAN (LoRa)</h6>
+            <span class="text-white-50 extra-small">Veľmi nízka dátová rýchlosť a prísne limity vysielania (duty cycle)</span>
+        </div>
+    </div>
+    <div class="col-md-3 col-6">
+        <div class="p-3 text-center rounded-3 border border-info border-opacity-50 h-100" style="background: rgba(14, 165, 233, 0.1);">
+            <i class="fa-solid fa-coins text-info mb-2 fs-4"></i>
+            <h6 class="text-white small">Infraštruktúra</h6>
+            <span class="text-white-50 extra-small">Extrémne vysoké náklady na budovanie hustej siete malých buniek</span>
+        </div>
+    </div>
+</div>
+
+<div class="section-divider my-5"></div>
+
+<div class="row mb-5">
+    <div class="col-12 text-start">
+        <div class="p-4 p-md-5 rounded-4" style="background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255,255,255,0.05);">
+            <h3 class="text-white text-uppercase mb-4 h4" style="font-family: 'Rajdhani', sans-serif;">Trendy ďalšieho vývoja</h3>
+            
+            <div class="row g-4">
+                
+                <div class="col-lg-8"> <div class="row g-3 h-100">
+                        
+                        <div class="col-md-6">
+                            <div class="p-3 rounded-3 h-100 border border-white border-opacity-10" style="background: rgba(255,255,255,0.03);">
+                                <div class="d-flex align-items-center mb-2">
+                                    <i class="fa-solid fa-link text-primary me-2 fs-5"></i>
+                                    <strong class="text-white small text-uppercase">Integrácia 5G a Wi-Fi</strong>
+                                </div>
+                                <p class="text-white-50 extra-small mb-0 text-justify" style="font-size: 0.85rem;">
+                                    Mobilné a lokálne siete sa prepájajú do jednotného ekosystému. Cieľom je plynulé prepínanie, vyššia efektivita a lepší používateľský komfort (automatický výber najvhodnejšieho prístupu).
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                             <div class="p-3 rounded-3 h-100 border border-white border-opacity-10" style="background: rgba(255,255,255,0.03);">
+                                <div class="d-flex align-items-center mb-2">
+                                    <i class="fa-solid fa-wave-square text-info me-2 fs-5"></i>
+                                    <strong class="text-white small text-uppercase">mmWave a sub-THz</strong>
+                                </div>
+                                <p class="text-white-50 extra-small mb-0 text-justify" style="font-size: 0.85rem;">
+                                    Využívanie vyšších frekvencií pre extrémne prenosové rýchlosti. Vyžadujú však hustejšiu infraštruktúru a pokročilé techniky smerovania signálu (Beamforming).
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="p-3 rounded-3 h-100 border border-white border-opacity-10" style="background: rgba(255,255,255,0.03);">
+                                <div class="d-flex align-items-center mb-2">
+                                    <i class="fa-solid fa-server text-success me-2 fs-5"></i>
+                                    <strong class="text-white small text-uppercase">Masívne IoT ekosystémy</strong>
+                                </div>
+                                <p class="text-white-50 extra-small mb-0 text-justify" style="font-size: 0.85rem;">
+                                    Neustály rast počtu zariadení od smart miest po priemyselné senzory. Dôraz na škálovateľnosť, nízku spotrebu energie a spoľahlivé spracovanie dát.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="p-3 rounded-3 h-100 border border-white border-opacity-10" style="background: rgba(255,255,255,0.03);">
+                                <div class="d-flex align-items-center mb-2">
+                                    <i class="fa-solid fa-network-wired text-warning me-2 fs-5"></i>
+                                    <strong class="text-white small text-uppercase">Open RAN</strong>
+                                </div>
+                                <p class="text-white-50 extra-small mb-0 text-justify" style="font-size: 0.85rem;">
+                                    Otvorená architektúra umožňujúca kombinovať zariadenia rôznych výrobcov. Znižuje závislosť od jedného dodávateľa a podporuje flexibilitu a inovácie.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="p-3 rounded-3 h-100 border border-white border-opacity-10" style="background: rgba(255,255,255,0.03);">
+                                <div class="d-flex align-items-center mb-2">
+                                    <i class="fa-solid fa-leaf text-success me-2 fs-5"></i>
+                                    <strong class="text-white small text-uppercase">Energetická efektivita</strong>
+                                </div>
+                                <p class="text-white-50 extra-small mb-0 text-justify" style="font-size: 0.85rem;">
+                                    Využitie AI na optimalizáciu výkonu a spotreby. Dynamické riadenie základňových staníc znižuje prevádzkové náklady aj ekologickú záťaž.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="p-3 rounded-3 h-100 border border-white border-opacity-10" style="background: rgba(255,255,255,0.03);">
+                                <div class="d-flex align-items-center mb-2">
+                                    <i class="fa-solid fa-building-shield text-danger me-2 fs-5"></i>
+                                    <strong class="text-white small text-uppercase">Privátne 5G siete</strong>
+                                </div>
+                                <p class="text-white-50 extra-small mb-0 text-justify" style="font-size: 0.85rem;">
+                                    Vlastné 5G siete podnikov pre výrobné haly a logistiku (Priemysel 4.0). Poskytujú vysokú spoľahlivosť, nízku latenciu a vyššiu bezpečnosť dát.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="h-100 p-4 rounded-3 border border-secondary border-opacity-25 position-relative overflow-hidden" style="background: rgba(15, 23, 42, 0.5);">
+                        
+                        <div class="position-relative" style="z-index: 2;">
+                            <h6 class="text-white mb-3 text-uppercase fw-bold" style="font-family: 'Rajdhani', sans-serif; letter-spacing: 1px;">
+                                <i class="fa-solid fa-rocket text-info me-2"></i>Smerom k 6G a Edge AI
+                            </h6>
+                            
+                            <p class="text-white small text-justify mb-3">
+                                Vývoj smeruje k plnej virtualizácii (Cloud-Native) a presunu výpočtového výkonu na okraj siete (<strong>Edge Computing</strong>). Prvé komerčné nasadenie 6G sietí sa očakáva okolo roku <strong>2030</strong>.
+                            </p>
+                            
+                            <p class="text-white-50 small text-justify mb-0 fst-italic border-top border-secondary border-opacity-25 pt-3">
+                                "6G prinesie integráciu komunikačných a senzorických funkcií (<strong>JCAS</strong>), čo umožní aplikácie ako <strong>digitálne dvojčatá</strong>, holografickú komunikáciu či lokalizáciu s presnosťou na centimetre."
+                            </p>
+                        </div>
+
+                        <div class="position-absolute bottom-0 end-0 pe-none opacity-25">
+                            <i class="fa-brands fa-connectdevelop text-info" style="font-size: 8rem; transform: translate(30%, 30%);"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            
+            <p class="text-white-50 small fst-italic text-center mt-4 mb-0 opacity-50">
+                Vývoj bezdrôtových technológií smeruje k stále väčšej integrácii, virtualizácii a inteligentnému riadeniu zdrojov, pričom hranice medzi mobilnými a lokálnymi sieťami postupne miznú.
+            </p>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,358 @@
+{% extends 'networks/base.html' %}
+
+{% block content %}
+<style>
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+  40% {transform: translateY(-10px);}
+  60% {transform: translateY(-5px);}
+}
+.animate-bounce {
+  animation: bounce 2s infinite;
+}
+.wave-divider {
+    width: 100%;
+    height: auto;
+    max-height: 80px;
+    object-fit: cover;
+    opacity: 1.8; 
+    margin: 3rem 0;
+    display: block;
+}
+</style>
+
+<div class="hero-section pb-2 mb-2" style="margin-top: -10rem;">
+    
+    <div class="row align-items-center" style="min-height: 400px;">
+        
+        <div class="col-lg-6 text-start ps-lg-5 pt-4">
+            <h1 class="text-uppercase mb-3 display-4 fw-bold" style="font-family: 'Rajdhani', sans-serif; text-shadow: 0 0 20px rgba(14, 165, 233, 0.4);">
+                Frekvenčné pásma
+            </h1>
+            <div style="width: 60px; height: 4px; background: #0ea5e9; margin-bottom: 1.5rem;"></div>
+            <p class="lead text-light opacity-75 mb-0" style="font-size: 1.2rem;">
+                Rádiové frekvenčné spektrum: Fyzikálne obmedzený prírodný zdroj a jeho správa.
+            </p>
+        </div>
+
+        <div class="col-lg-6 mt-4 mt-lg-0">
+            <div class="position-relative rounded-4 shadow-lg overflow-hidden border border-secondary border-opacity-25" 
+                 style="transform: perspective(1000px) rotateY(-5deg); transition: transform 0.3s ease;">
+                
+                <img src="/static/images/pasma.png" 
+                     alt="Frekvenčné pásma" 
+                     class="img-fluid w-100"
+                     style="object-fit: cover;">
+                
+                <div class="position-absolute top-0 start-0 w-100 h-100" 
+                     style="background: rgba(10, 15, 30, 0.19); pointer-events: none;"></div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class="row justify-content-center mb-5">
+    <div class="col-lg-12">
+        <div class="p-4 p-md-5 rounded-4" style="background: rgba(30, 41, 59, 0.4); border-left: 4px solid var(--neon-purple);">
+            <div class="d-flex align-items-start">
+                <i class="fa-solid fa-wave-square text-info fs-2 me-4 mt-1 d-none d-md-block"></i>
+                <div>
+                    <h3 class="text-white mb-4 text-uppercase" style="font-family: 'Rajdhani', sans-serif;">Rádiové frekvenčné spektrum</h3>
+                    
+                    <p class="text-white-50 fs-5" style="text-align: justify;">
+                        Rádiové frekvenčné spektrum predstavuje časť elektromagnetického spektra využívanú na bezdrôtovú komunikáciu (cca <strong>3 kHz až 300 GHz</strong>). Spektrum je fyzikálne 
+                        obmedzený prírodný zdroj, ktorý musí byť efektívne spravovaný, aby sa zabránilo rušeniu medzi jednotlivými službami a zabezpečila spoľahlivá prevádzka komunikačných systémov.
+                    </p>
+                    <p class="text-white-50 fs-5 mb-0" style="text-align: justify;">
+                        Vzhľadom na rastúci počet mobilných zariadení, IoT technológií a bezdrôtových služieb sa spektrum stáva čoraz hodnotnejším a strategicky významným zdrojom. Jeho správa je preto 
+                        regulovaná na národnej aj medzinárodnej úrovni.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<img src="/static/images/border.png" alt="divider" class="wave-divider">
+
+
+<div class="row g-4 mb-5">
+    
+    <div class="col-lg-4">
+        <div class="custom-card h-100 d-flex flex-column p-0 overflow-hidden">
+            <div class="p-4" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.2), rgba(16, 185, 129, 0.05)); border-bottom: 1px solid rgba(16, 185, 129, 0.2);">
+                <div class="d-flex align-items-center">
+                    <div class="icon-box mb-0 me-3 shadow-none" style="background: transparent; border: 1px solid #10b981; color: #10b981; width: 45px; height: 45px; font-size: 1.2rem;">
+                        <i class="fa-solid fa-signal"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-uppercase text-white mb-0" style="font-size: 1.1rem; letter-spacing: 1px;">Nízke pásma</h4>
+                        <span class="text-success small opacity-75"><strong>sub-1 GHz</strong></span>
+                    </div>
+                </div>
+                <p class="text-white-50 mt-3 mb-0 small">
+                    Zahŕňajú frekvencie do 1 GHz (napríklad 700 MHz, 800 MHz a 900 MHz.)
+                </p>
+            </div>
+            
+            <div class="p-4 flex-grow-1">
+                <h6 class="text-white text-uppercase small ls-1 mb-3">
+                    <i class="fa-solid fa-atom text-success me-2"></i>Fyzikálne vlastnosti
+                </h6>
+                <p class="text-white-50 small" style="text-align: justify; line-height: 1.7;">
+                    Nižšie frekvencie sa vyznačujú dlhšou vlnovou dĺžkou, čo umožňuje lepšiu difrakciu (ohyb) signálu okolo prekážok a vyššiu schopnosť prenikať budovami. Útlm signálu je pri 
+                    rovnakých podmienkach nižší než pri vyšších frekvenciách, čo umožňuje pokrytie väčšieho územia s menším počtom vysielačov. Nevýhodou je obmedzená dostupná šírka pásma, a teda nižšia prenosová kapacita.
+                </p>
+            </div>
+
+            <div class="p-4" style="background: rgba(0, 0, 0, 0.2); border-top: 1px solid rgba(255, 255, 255, 0.05);">
+                <h6 class="text-white text-uppercase small ls-1 mb-2">
+                    <i class="fa-solid fa-layer-group text-success me-2"></i>Kľúčové využitie
+                </h6>
+                <p class="text-info small mb-0">
+                    Celoplošné mobilné pokrytie (LTE, 5G), IoT siete v sub-GHz pásmach, kritická komunikácia a verejné bezpečnostné siete.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="custom-card h-100 d-flex flex-column p-0 overflow-hidden" style="border-color: rgba(14, 165, 233, 0.4);">
+            <div class="p-4" style="background: linear-gradient(135deg, rgba(14, 165, 233, 0.2), rgba(14, 165, 233, 0.05)); border-bottom: 1px solid rgba(14, 165, 233, 0.2);">
+                <div class="d-flex align-items-center">
+                    <div class="icon-box mb-0 me-3 shadow-none" style="background: transparent; border: 1px solid var(--neon-blue); color: var(--neon-blue); width: 45px; height: 45px; font-size: 1.2rem;">
+                        <i class="fa-solid fa-wifi"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-uppercase text-white mb-0" style="font-size: 1.1rem; letter-spacing: 1px;">Stredné pásma</h4>
+                        <span class="text-primary small opacity-75"><strong>1 – 6 GHz</strong></span>
+                    </div>
+                </div>
+                <p class="text-white-50 mt-3 mb-0 small">
+                    Zahŕňajú frekvencie približne od 1 GHz do 6 GHz (napr. 2,4 GHz, 3,5 GHz, 5 GHz).
+                </p>
+            </div>
+
+            <div class="p-4 flex-grow-1">
+                <h6 class="text-white text-uppercase small ls-1 mb-3">
+                    <i class="fa-solid fa-atom text-primary me-2"></i>Fyzikálne vlastnosti
+                </h6>
+                <p class="text-white-50 small" style="text-align: justify; line-height: 1.7;">
+                    Tieto pásma predstavujú kompromis medzi dosahom a kapacitou. Umožňujú vyššie dátové rýchlosti než sub-1 GHz pásma, pričom si zachovávajú relatívne dobrú penetráciu 
+                    cez budovy. Sú vhodné pre hustejšie mestské prostredie a poskytujú efektívnu rovnováhu medzi pokrytím a prenosovou kapacitou.
+                </p>
+            </div>
+
+            <div class="p-4" style="background: rgba(0, 0, 0, 0.2); border-top: 1px solid rgba(255, 255, 255, 0.05);">
+                <h6 class="text-white text-uppercase small ls-1 mb-2">
+                    <i class="fa-solid fa-layer-group text-primary me-2"></i>Kľúčové využitie
+                </h6>
+                <p class="text-info small mb-0">
+                    Wi-Fi siete (2,4 GHz a 5 GHz), 5G pásmo 3,4–3,8 GHz (tzv. C-band), Bluetooth a ďalšie bezdrôtové technológie.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="custom-card h-100 d-flex flex-column p-0 overflow-hidden">
+            <div class="p-4" style="background: linear-gradient(135deg, rgba(244, 63, 94, 0.2), rgba(244, 63, 94, 0.05)); border-bottom: 1px solid rgba(244, 63, 94, 0.2);">
+                <div class="d-flex align-items-center">
+                    <div class="icon-box mb-0 me-3 shadow-none" style="background: transparent; border: 1px solid #e11d48; color: #e11d48; width: 45px; height: 45px; font-size: 1.2rem;">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-uppercase text-white mb-0" style="font-size: 1.1rem; letter-spacing: 1px;">Vysoké pásma</h4>
+                        <span class="text-danger small opacity-75"><strong>mmWave > 24 GHz</strong></span>
+                    </div>
+                </div>
+                <p class="text-white-50 mt-3 mb-0 small">
+                    Zahŕňajú frekvencie približne nad 24 GHz (napr. 26 GHz, 28 GHz, 60 GHz).
+                </p>
+            </div>
+
+            <div class="p-4 flex-grow-1">
+                <h6 class="text-white text-uppercase small ls-1 mb-3">
+                    <i class="fa-solid fa-atom text-danger me-2"></i>Fyzikálne vlastnosti
+                </h6>
+                <p class="text-white-50 small" style="text-align: justify; line-height: 1.7;">
+                    Vysoké frekvencie umožňujú extrémne vysoké prenosové rýchlosti vďaka širokej dostupnej šírke pásma. Signál sa však šíri prevažne priamou viditeľnosťou (line-of-sight) a je výrazne citlivý na útlm 
+                    spôsobený prekážkami, dažďom či stenami budov. Z tohto dôvodu je dosah obmedzený a vyžaduje hustejšiu sieť vysielačov a pokročilé techniky smerovania signálu (napr. beamforming).
+                </p>
+            </div>
+
+            <div class="p-4" style="background: rgba(0, 0, 0, 0.2); border-top: 1px solid rgba(255, 255, 255, 0.05);">
+                <h6 class="text-white text-uppercase small ls-1 mb-2">
+                    <i class="fa-solid fa-layer-group text-danger me-2"></i>Kľúčové využitie
+                </h6>
+                <p class="text-info small mb-0">
+                    5G mmWave siete v husto osídlených oblastiach, vysokokapacitné hotspoty, WiGig (60 GHz), špecializované priemyselné aplikácie.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mb-5">
+    <div class="col-12">
+        <h4 class="text-white text-center mb-4" style="font-family: 'Rajdhani', sans-serif;">Súhrnné porovnanie parametrov</h4>
+        
+        <div class="table-responsive">
+            <table class="tech-table text-center">
+                <thead>
+                    <tr>
+                        <th class="text-start ps-4">Pásmo</th>
+                        <th>Frekvencie</th>
+                        <th>Dosah</th>
+                        <th>Kapacita</th>
+                        <th>Schopnosť prenikať cez prekážky</th>
+                        <th>Typické použitie</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="text-start ps-4 fw-bold text-white">
+                            <i class="fa-solid fa-signal text-success me-2"></i> Nízke pásma
+                        </td>
+                        <td>Sub-1 GHz</td>
+                        <td><span class="badge bg-success bg-opacity-25 text-success border border-success">Veľmi dlhý</span></td>
+                        <td><span class="text-white-50">Nízka</span></td>
+                        <td><span class="text-success fw-bold">Vynikajúca</span></td>
+                        <td class="text-start"><small>LTE, IoT, TV </small></td>
+                    </tr>
+                    
+                    <tr>
+                        <td class="text-start ps-4 fw-bold text-white">
+                            <i class="fa-solid fa-wifi text-primary me-2"></i> Stredné pásma
+                        </td>
+                        <td>1 – 6 GHz</td>
+                        <td><span class="badge bg-primary bg-opacity-25 text-primary border border-primary">Stredný</span></td>
+                        <td><span class="text-white">Vysoká</span></td>
+                        <td><span class="text-info">Dobrá</span></td>
+                        <td class="text-start"><small>Wi-Fi, 5G (C-Band), Bluetooth</small></td>
+                    </tr>
+
+                    <tr>
+                        <td class="text-start ps-4 fw-bold text-white">
+                            <i class="fa-solid fa-bolt text-danger me-2"></i> Vysoké pásma
+                        </td>
+                        <td>> 24 GHz</td>
+                        <td><span class="badge bg-danger bg-opacity-25 text-danger border border-danger">Veľmi krátky</span></td>
+                        <td><span class="text-white fw-bold">Veľmi vysoká</span></td>
+                        <td><span class="text-danger">Veľmi slabá</span></td>
+                        <td class="text-start"><small>5G mmWave, Priemyselné zóny, WiGig</small></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="text-center text-info mt-2 fst-italic">
+            <i class="fa-solid fa-circle-info me-1"></i> Tabuľka 1: Závislosť medzi frekvenciou a fyzikálnymi vlastnosťami šírenia signálu.
+        </p>
+    </div>
+</div>
+
+<img src="/static/images/border.png" alt="divider" class="wave-divider">
+
+<h2 class="text-center text-white text-uppercase mb-5" style="font-family: 'Rajdhani', sans-serif;">Licencované a nelicencované pásma</h2>
+<div class="row g-4 mb-5">
+    <div class="col-lg-6">
+        <div class="p-5 h-100 rounded-4" style="background: rgba(15, 23, 42, 0.8); border: 1px solid rgba(255,255,255,0.1);">
+            <h3 class="text-info mb-4"><i class="fa-solid fa-file-contract me-2"></i>Licencované pásma</h3>
+            <p class="text-white-50" style="text-align: justify;">
+                Licencované pásma sú prideľované konkrétnym subjektom (najčastejšie mobilným operátorom) prostredníctvom aukcií alebo individuálnych povolení. Držiteľ licencie má výhradné právo využívať dané frekvenčné pásmo za stanovených podmienok.
+            </p>
+            
+            <div class="mt-4">
+                <h5 class="text-white text-uppercase ls-1">Výhody:</h5>
+                <ul class="list-unstyled text-white-50">
+                    <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i>Garantovaná kvalita služby</li>
+                    <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i>Kontrolované rušenie</li>
+                    <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i>Stabilné prostredie pre investície</li>
+                </ul>
+            </div>
+            
+            <div class="mt-4 pt-3 border-top border-secondary border-opacity-25">
+                <span class="text-white"><strong>Príklad v ČR:</strong> 700 MHz, 800 MHz, 1800 MHz, 3,5 GHz pre LTE a 5G.</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-6">
+        <div class="p-5 h-100 rounded-4" style="background: rgba(30, 41, 59, 0.4); border: 1px solid rgba(255,255,255,0.1);">
+            <h3 class="text-warning mb-4"><i class="fa-solid fa-users-rays me-2"></i>Nelicencované (ISM) pásma</h3>
+            <p class="text-white-50" style="text-align: justify;">
+                Nelicencované pásma umožňujú využívanie bez individuálnej licencie, avšak za splnenia technických podmienok (napr. výkonové limity, duty cycle).
+            </p>
+            <p class="text-white-50 fst-italic">
+                V Európskej únii sa napríklad v pásme 868 MHz uplatňuje obmedzenie tzv. duty cycle (napr. 1 % alebo 0,1 %), aby sa zabránilo nadmernému zaťaženiu spektra.
+            </p>
+            
+            <div class="mt-4">
+                <div class="row">
+                    <div class="col-6">
+                        <h5 class="text-white text-uppercase ls-1">Výhody:</h5>
+                        <ul class="list-unstyled text-white-50">
+                            <li><i class="fa-solid fa-plus text-success me-1"></i>Podpora inovácií</li>
+                            <li><i class="fa-solid fa-plus text-success me-1"></i>Nízka vstupná bariéra</li>
+                            <li><i class="fa-solid fa-plus text-success me-1"></i>Široké využitie IoT</li>
+                        </ul>
+                    </div>
+                    <div class="col-6">
+                        <h5 class="text-white text-uppercase ls-1">Nevýhody:</h5>
+                        <ul class="list-unstyled text-white-50">
+                            <li><i class="fa-solid fa-minus text-danger me-1"></i>Vyššie riziko rušenia</li>
+                            <li><i class="fa-solid fa-minus text-danger me-1"></i>Obmedzené parametre</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-top border-secondary border-opacity-25">
+                <span class="text-white"><strong>Najznámejšie:</strong> 2,4 GHz, 5 GHz (Wi-Fi), 868 MHz (IoT).</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<h2 class="text-center text-white text-uppercase mb-5" style="font-family: 'Rajdhani', sans-serif;">Správa spektra v ČR</h2>
+
+<div class="row align-items-center mb-5 p-4 rounded-4" style="background: linear-gradient(90deg, rgba(15, 23, 42, 0.9) 0%, rgba(30, 58, 138, 0.3) 100%); border: 1px solid rgba(14, 165, 233, 0.2);">
+    
+    <div class="col-lg-3 text-center text-lg-end pe-lg-5">
+        <div class="d-inline-block p-4 rounded-circle mb-4 mb-lg-0" style="background: rgba(14, 165, 233, 0.1); box-shadow: 0 0 30px rgba(14, 165, 233, 0.1);">
+            <i class="fa-solid fa-tower-broadcast text-info" style="font-size: 4rem;"></i>
+        </div>
+    </div>
+    
+    <div class="col-lg-9">
+        <h4 class="text-white mb-3">Zodpovednosť nesie <span class="text-info">Český telekomunikačný úrad (ČTÚ)</span>.</h4>
+        <p class="text-white-50 mb-4">
+            V Českej republike je za správu rádiového spektra zodpovedný ČTÚ. Ten vykonáva nasledujúce činnosti:
+        </p>
+        
+        <div class="row g-3 mb-4">
+            <div class="col-md-6">
+                <ul class="list-unstyled text-white-50">
+                    <li class="mb-2"><i class="fa-solid fa-caret-right text-primary me-2"></i>Vydáva všeobecné oprávnenia</li>
+                    <li class="mb-2"><i class="fa-solid fa-caret-right text-primary me-2"></i>Organizuje aukcie frekvencií</li>
+                </ul>
+            </div>
+            <div class="col-md-6">
+                <ul class="list-unstyled text-white-50">
+                    <li class="mb-2"><i class="fa-solid fa-caret-right text-primary me-2"></i>Kontroluje dodržiavanie podmienok</li>
+                    <li class="mb-2"><i class="fa-solid fa-caret-right text-primary me-2"></i>Rieši rušenie rádiových služieb</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="p-3 rounded-3" style="background: rgba(14, 165, 233, 0.1); border-left: 3px solid var(--neon-blue);">
+            <p class="mb-0 text-white">
+                <i class="fa-solid fa-globe me-2 text-info"></i>
+                ČTÚ vychádza z medzinárodných pravidiel stanovených <strong>ITU</strong> (Medzinárodná telekomunikačná únia) a z európskej harmonizácie frekvenčných pásiem.
+            </p>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
